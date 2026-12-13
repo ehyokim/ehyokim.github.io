@@ -120,6 +120,7 @@ ul.bullets li { margin-bottom: 0.15rem; }
 
 table.edu { border-collapse: collapse; width: 100%; }
 table.edu td { padding: 0.15rem 0; vertical-align: top; }
+table.edu .sub { display: block; font-size: 0.88rem; color: var(--muted); }
 table.edu td.when { color: var(--muted); white-space: nowrap; padding-left: 1rem; text-align: right; }
 
 .todo {
