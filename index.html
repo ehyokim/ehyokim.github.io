@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Edward Kim</title>
+  <meta name="description" content="Edward Kim, Ph.D. student at USC working on formal verification of cyber-physical systems.">
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+
+  <header>
+    <div>
+      <h1>Edward Kim<span class="native">김효민</span></h1>
+      <p class="affil">Ph.D. student, Electrical and Computer Engineering<br>
+        University of Southern California</p>
+      <p class="affil">ekim4175 [at] usc [dot] edu</p>
+      <p class="links">
+        <a href="https://github.com/ekim1919/CV/blob/master/current/EdwardKimCV.pdf">CV</a>
+        <a href="https://github.com/ekim1919">GitHub</a>
+        <a href="https://scholar.google.com/citations?hl=en&amp;user=Wn6iETgAAAAJ">Google Scholar</a>
+        <a href="https://www.linkedin.com/in/edward-kim-620356184">LinkedIn</a>
+      </p>
+    </div>
+    <img class="photo" src="images/profile.jpg" alt="Photo of Edward Kim">
+  </header>
+
+  <section>
+    <h2>About</h2>
+    <p>
+      I'm a Ph.D. student in Electrical and Computer Engineering at USC, advised by
+      <a href="https://jdeshmukh.github.io/">Jyo Deshmukh</a>.
+      My research is on <strong>predictive monitoring</strong> and
+      <strong>reachability analysis</strong> for cyber-physical systems.
+      I'm especially interested in using tools from high-dimensional probability,
+      statistics, and geometry to make monitoring and reachability work
+      when the state space is high-dimensional.
+    </p>
+    <p class="note">Interests: formal methods · predictive monitoring ·
+      spatio-temporal and geometric model checking ·
+      high-dimensional probability and statistics · PDEs and SDEs · statistical learning theory · quantum computation and information</p>
+    <p>
+      Before USC, I did my M.S. in Computer Science at
+      <a href="https://cs.unc.edu/">UNC Chapel Hill</a> with
+      <a href="https://www.cs.unc.edu/~psd/">Parasara Sridhar Duggirala</a>,
+      where I built <a href="https://github.com/Tarheel-Formal-Methods/kaa-dynamic">Kaa</a>,
+      a reachability tool based on dynamic parallelotope bundles, and
+      collaborated with <a href="https://www3.cs.stonybrook.edu/~sbak/">Stanley Bak</a> at Stony Brook University. I received my B.A. in
+      Computer Science and Pure Mathematics from <a href="https://eecs.berkeley.edu/">UC Berkeley</a>.
+    </p>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+    <ul class="entries exp">
+      <li>
+        <div class="exp-head"><span class="role">Research Assistant</span><span class="when">Nov 2026 – present</span></div>
+        <span class="org">University of Southern California</span>
+      </li>
+      <li>
+        <div class="exp-head"><span class="role">Teaching Assistant</span><span class="when">Jan 2026 – May 2026</span></div>
+        <span class="org">University of Southern California</span>
+        <span class="note">TA for EE 364: Probability and Statistics for EE/CS.</span>
+      </li>
+      <li>
+        <div class="exp-head"><span class="role">Research Assistant</span><span class="when">Apr 2019 – Jun 2022</span></div>
+        <span class="org">University of North Carolina at Chapel Hill</span>
+        <span class="note">Formal Methods and Verification group. Worked on reachability of nonlinear dynamical systems and hybrid automata, and on counterexample generation for safety verification of cyber-physical systems.</span>
+        <ul class="bullets">
+          <li>Built Kaa, a tool that computes and plots over-approximations of reachable sets using parallelotope bundles and Bernstein polynomials, greatly improving on the usability of the only earlier tool for these techniques.</li>
+          <li>Studied how well dynamic bundle-swapping strategies improve the over-approximation of reachable sets for nonlinear dynamical systems.</li>
+          <li>Applied these reachability techniques to model COVID-19 disease dynamics.</li>
+          <li>Used NumPy, SymPy, SciPy, GLPK, Kodiak, and Matplotlib.</li>
+        </ul>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Publications</h2>
+    <ul class="entries">
+      <li>
+        <span class="title">Coverage-guided fuzz testing for cyber-physical systems</span>
+        <span class="authors">Sanaz Sheikhi, <span class="me">Edward Kim</span>, Parasara Sridhar Duggirala, Stanley Bak</span>
+        <span class="venue"><em>ICCPS 2022</em>, 13th ACM/IEEE International Conference on Cyber-Physical Systems</span>
+        <span class="tags"><a href="https://doi.org/10.1109/ICCPS54341.2022.00009">paper</a></span>
+      </li>
+      <li>
+        <span class="title">Automatic dynamic parallelotope bundles for reachability analysis of nonlinear systems</span>
+        <span class="authors"><span class="me">Edward Kim</span>, Stanley Bak, Parasara Sridhar Duggirala</span>
+        <span class="venue"><em>FORMATS 2021</em>, 19th International Conference on Formal Modeling and Analysis of Timed Systems, LNCS 12860</span>
+        <span class="tags">
+          <a href="https://arxiv.org/abs/2105.11796">arXiv</a>
+          <a href="files/formats21.pdf">slides</a>
+          <a href="https://doi.org/10.1007/978-3-030-85037-1_4">paper</a>
+        </span>
+      </li>
+      <li>
+        <span class="title">ARCH-COMP21 category report: continuous and hybrid systems with nonlinear dynamics</span>
+        <span class="authors">Luca Geretti, Julien Alexandre dit Sandretto, Matthias Althoff, Luis Benet, Alexandre Chapoutot, Pieter Collins, Parasara Sridhar Duggirala, Marcelo Forets, <span class="me">Edward Kim</span>, Uziel Linares, David P. Sanders, Christian Schilling, Mark Wetzlinger</span>
+        <span class="venue"><em>ARCH 2021</em>, 8th International Workshop on Applied Verification for Continuous and Hybrid Systems</span>
+        <span class="tags"><a href="https://easychair.org/publications/paper/GWwz">paper</a></span>
+      </li>
+      <li>
+        <span class="title">Kaa: a Python implementation of reachable set computation using Bernstein polynomials</span>
+        <span class="authors"><span class="me">Edward Kim</span>, Parasara Sridhar Duggirala</span>
+        <span class="venue"><em>ARCH 2020</em>, 7th International Workshop on Applied Verification for Continuous and Hybrid Systems</span>
+        <span class="tags">
+          <a href="https://easychair.org/publications/open/Flp2">paper</a>
+          <a href="files/ARCH2020.pdf">slides</a>
+        </span>
+      </li>
+      <li>
+        <span class="title">Some inequalities involving geometric and harmonic means</span>
+        <span class="authors">Wei-Kai Lai, <span class="me">Edward Kim</span></span>
+        <span class="venue"><em>International Mathematical Forum</em> 11(4), 163–169, 2016</span>
+      </li>
+    </ul>
+
+    <p class="note">Also: <a href="https://sigbed.org/2021/06/21/sidbed-blog-covid-formal-verification/">COVID infection prediction using CPS formal verification methods</a>, with Stanley Bak and Parasara Sridhar Duggirala, ACM SIGBED Blog, 2021.</p>
+  </section>
+
+  <section>
+    <h2>Software</h2>
+    <ul class="entries">
+      <li>
+        <span class="title"><a href="https://github.com/Tarheel-Formal-Methods/kaa-dynamic">Kaa</a></span>
+        <span class="note">Reachable-set computation for nonlinear systems with polynomial dynamics, using dynamically reoriented parallelotope bundles. Includes tools to plot how different bundle strategies evolve.</span>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Service</h2>
+    <ul class="entries">
+      <li>
+        <span class="title">Artifact evaluation committee, <a href="http://i-cav.org/2022/">CAV 2022</a> and <a href="https://iccps.acm.org/2022/">ICCPS 2022</a></span>
+      </li>
+      <li>
+        <span class="title">Reviewer, <em>Information and Computation</em></span>
+        <span class="note">Special issue on formal verification of cyber-physical systems, 2022</span>
+      </li>
+      <li>
+        <span class="title">Organizer, UNC Real-Time and Cyber-Physical Systems Lunch Seminar</span>
+        <span class="note">Spring 2021</span>
+      </li>
+      <li>
+        <span class="title">Research mentor, South Carolina State University deep learning group</span>
+        <span class="note">Mentored undergraduates from under-represented groups, with the SC Cancer Disparities Research Center, 2021–2022</span>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <table class="edu">
+      <tr><td>Ph.D., Electrical and Computer Engineering, University of Southern California</td><td class="when">present</td></tr>
+      <tr><td>M.S., Computer Science, University of North Carolina at Chapel Hill</td><td class="when">2022</td></tr>
+      <tr><td>B.A., Computer Science and Pure Mathematics (Honors), UC Berkeley</td><td class="when">2017</td></tr>
+    </table>
+    <p class="note"><a href="courses.html">Selected coursework</a></p>
+  </section>
+
+  <footer>Last updated December 2026</footer>
+
+</main>
+</body>
+</html>
